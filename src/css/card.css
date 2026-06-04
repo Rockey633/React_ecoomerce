@@ -1,0 +1,19 @@
+.product_card {
+    display: flex;   
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 100px;
+    
+
+}
+.product_card img{
+    width: 400px;
+    height: 400px;
+}
+.product_card,h3,span{
+    display: flex;
+    justify-content: center;
+    font-size:1.5rem;
+
+}
